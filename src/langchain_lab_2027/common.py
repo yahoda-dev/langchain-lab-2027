@@ -1,0 +1,1 @@
+DEFAULT_MODEL = "qwen2.5-coder:7b" # 본인 환경에 맞는 모델명을 입력하세요.

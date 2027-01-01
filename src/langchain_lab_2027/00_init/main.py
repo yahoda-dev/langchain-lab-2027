@@ -5,7 +5,7 @@ from pypdf import PdfReader
 from langchain_core.documents import Document
 import httpx
 
-DEFAULT_MODEL = "qwen3.5:4b"
+from langchain_lab_2027.common import DEFAULT_MODEL
 
 
 def main() -> None:
